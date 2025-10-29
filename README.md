@@ -1,24 +1,15 @@
-# \# SMS Spam Detection 📱🤖
+# SMS Spam Detection 📱🤖
 
-# 
+This project classifies SMS messages as **Spam** or **Ham (Not Spam)** using Machine Learning and NLP.
 
-# A machine learning model that classifies SMS messages as \*\*Spam\*\* or \*\*Ham (Not Spam)\*\* using NLP techniques and scikit-learn.
+## 🚀 Technologies Used
+- Python
+- Scikit-learn
+- NLTK
+- Pandas
 
-# 
-
-# \## 📊 Dataset
-
-# The dataset used is `spam.csv`, containing labeled SMS messages.
-
-# 
-
-# \## 🧠 Model
-
-# The model uses:
-
-# \- TF-IDF Vectorization
-
-# \- Multinomial Naive Bayes classifier
-
-
-
+## 🧠 How It Works
+1. Clean and preprocess the dataset.
+2. Use TF-IDF vectorization.
+3. Train a Naive Bayes classifier.
+4. Evaluate accuracy and confusion matrix.
